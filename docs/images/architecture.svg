@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="428" viewBox="0 0 515 214" role="img"><title>TCP byte streams and UDP datagrams enter the TX path. RX validates complete frames before offering data. Only the MAC faces the PHY.</title>
+<rect x="0" y="0" width="515" height="214" rx="0" fill="#F1F6F7"/>
+<rect x="97" y="10" width="321" height="192" rx="5" fill="#FFFFFF"/>
+<text x="108" y="28" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9.5" fill="#006F75" text-anchor="start">TCP / IP OFFLOAD</text>
+<text x="408" y="28" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.2" fill="#455E6E" text-anchor="end">One clock domain</text>
+<rect x="9" y="39" width="68" height="110" rx="4" fill="#123641"/>
+<rect x="438" y="39" width="68" height="110" rx="4" fill="#123641"/>
+<text x="43" y="72" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9" fill="#FFFFFF" text-anchor="middle">Application</text>
+<text x="43" y="85" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9" fill="#FFFFFF" text-anchor="middle">logic</text>
+<text x="43" y="112" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.5" fill="#FFFFFF" text-anchor="middle">Byte streams</text>
+<text x="43" y="123" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.5" fill="#FFFFFF" text-anchor="middle">+ datagrams</text>
+<text x="472" y="72" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9" fill="#FFFFFF" text-anchor="middle">Ethernet</text>
+<text x="472" y="85" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9" fill="#FFFFFF" text-anchor="middle">MAC</text>
+<text x="472" y="112" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.5" fill="#FFFFFF" text-anchor="middle">32-bit</text>
+<text x="472" y="123" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.5" fill="#FFFFFF" text-anchor="middle">frames</text>
+<rect x="107" y="39" width="113" height="53" rx="3" fill="#D9F5F1"/>
+<text x="163.5" y="63.5" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9" fill="#123641" text-anchor="middle">TCP, 1 to 4 times</text>
+<text x="163.5" y="75.5" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8" fill="#006F75" text-anchor="middle">State and two buffers</text>
+<rect x="107" y="114" width="113" height="35" rx="3" fill="#D9F5F1"/>
+<text x="163.5" y="129.5" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9" fill="#123641" text-anchor="middle">UDP</text>
+<text x="163.5" y="141.5" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8" fill="#006F75" text-anchor="middle">TX and RX buffers</text>
+<rect x="249" y="39" width="159" height="42" rx="3" fill="#D9F5F1"/>
+<text x="328.5" y="58.0" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9" fill="#123641" text-anchor="middle">Frame assembly</text>
+<text x="328.5" y="70.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8" fill="#006F75" text-anchor="middle">Ethernet, IPv4, TCP and UDP</text>
+<rect x="249" y="107" width="159" height="42" rx="3" fill="#D9F5F1"/>
+<text x="328.5" y="126.0" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9" fill="#123641" text-anchor="middle">Frame validation</text>
+<text x="328.5" y="138.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8" fill="#006F75" text-anchor="middle">Address, length and checksum</text>
+<path d="M77 56 L107 56" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M107 56 L103.5691652745447 58.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M107 56 L103.5691652745447 53.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M107 76 L77 76" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M77 76 L80.4308347254553 73.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M77 76 L80.4308347254553 78.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M77 125 L107 125" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M107 125 L103.5691652745447 127.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M107 125 L103.5691652745447 122.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M107 139 L77 139" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M77 139 L80.4308347254553 136.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M77 139 L80.4308347254553 141.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M220 56 L249 56" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M249 56 L245.5691652745447 58.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M249 56 L245.5691652745447 53.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M408 60 L438 60" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M438 60 L434.56916527454473 62.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M438 60 L434.56916527454473 57.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M438 128 L408 128" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M408 128 L411.43083472545527 125.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M408 128 L411.43083472545527 130.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M249 139 L220 139" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M220 139 L223.4308347254553 136.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M220 139 L223.4308347254553 141.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M249 120 L234 120" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M234 120 L234 76" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M234 76 L220 76" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M220 76 L223.4308347254553 73.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M220 76 L223.4308347254553 78.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M220 122 L241 122" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M241 122 L241 70" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M241 70 L249 70" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M249 70 L245.5691652745447 72.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M249 70 L245.5691652745447 67.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<rect x="107" y="161" width="301" height="29" rx="3" fill="#F1F6F7"/>
+<text x="257" y="179" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.7" fill="#123641" text-anchor="middle">ARP cache and resolver     /     ICMP echo     /     Events and counters</text>
+<rect x="9" y="161" width="68" height="29" rx="2" fill="#FFFFFF"/>
+<text x="43" y="173" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8" fill="#006F75" text-anchor="middle">Native or</text>
+<text x="43" y="183" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="8" fill="#006F75" text-anchor="middle">AXI4-Lite</text>
+<path d="M77 175 L107 175" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M107 175 L103.5691652745447 177.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M107 175 L103.5691652745447 172.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+</svg>

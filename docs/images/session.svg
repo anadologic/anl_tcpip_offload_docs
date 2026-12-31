@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="612" viewBox="0 0 515 306" role="img"><title>A server connection from LISTEN to CLOSED: handshake, one request, one reply and an orderly close started by the peer.</title>
+<rect x="0" y="0" width="515" height="306" rx="0" fill="#F1F6F7"/>
+<rect x="10" y="8" width="120" height="22" rx="3" fill="#123641"/>
+<text x="70.0" y="23" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9.5" fill="#FFFFFF" text-anchor="middle">Application</text>
+<rect x="197" y="8" width="120" height="22" rx="3" fill="#123641"/>
+<text x="257.0" y="23" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9.5" fill="#FFFFFF" text-anchor="middle">TCP/IP Offload</text>
+<rect x="384" y="8" width="120" height="22" rx="3" fill="#123641"/>
+<text x="444.0" y="23" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9.5" fill="#FFFFFF" text-anchor="middle">Peer</text>
+<path d="M70 30 L70 298" stroke="#C9DDE1" stroke-width="1.2" fill="none"/>
+<path d="M257 30 L257 298" stroke="#C9DDE1" stroke-width="1.2" fill="none"/>
+<path d="M444 30 L444 298" stroke="#C9DDE1" stroke-width="1.2" fill="none"/>
+<path d="M70 50 L254 50" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M254 50 L250.5691652745447 52.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M254 50 L250.5691652745447 47.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="163" y="46" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#123641" text-anchor="middle">LISTEN on a local port</text>
+<path d="M441 68 L260 68" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 68 L263.43083472545527 65.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 68 L263.43083472545527 70.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="64" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">SYN</text>
+<path d="M257 86 L441 86" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M441 86 L437.56916527454473 88.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M441 86 L437.56916527454473 83.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="82" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">SYN, ACK</text>
+<path d="M441 104 L260 104" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 104 L263.43083472545527 101.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 104 L263.43083472545527 106.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="100" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">ACK</text>
+<path d="M254 118 L72 118" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M72 118 L75.4308347254553 115.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M72 118 L75.4308347254553 120.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="163" y="114" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#123641" text-anchor="middle">Event CONNECTED</text>
+<path d="M441 138 L260 138" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 138 L263.43083472545527 135.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 138 L263.43083472545527 140.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="134" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">Data</text>
+<path d="M254 152 L72 152" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M72 152 L75.4308347254553 149.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M72 152 L75.4308347254553 154.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="163" y="148" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#123641" text-anchor="middle">Bytes, TLAST after PSH</text>
+<path d="M257 160 L441 160" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M441 160 L437.56916527454473 162.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M441 160 L437.56916527454473 157.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="156" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">ACK, window</text>
+<path d="M70 180 L254 180" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M254 180 L250.5691652745447 182.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M254 180 L250.5691652745447 177.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="163" y="176" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#123641" text-anchor="middle">Bytes, TLAST means push</text>
+<path d="M257 192 L441 192" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M441 192 L437.56916527454473 194.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M441 192 L437.56916527454473 189.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="188" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">Data, PSH</text>
+<path d="M441 210 L260 210" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 210 L263.43083472545527 207.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 210 L263.43083472545527 212.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="206" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">ACK, window</text>
+<path d="M441 230 L260 230" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 230 L263.43083472545527 227.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 230 L263.43083472545527 232.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="226" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">FIN</text>
+<path d="M257 248 L441 248" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M441 248 L437.56916527454473 250.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M441 248 L437.56916527454473 245.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="244" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">ACK</text>
+<path d="M254 244 L72 244" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M72 244 L75.4308347254553 241.94345603338755" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M72 244 L75.4308347254553 246.05654396661245" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="163" y="240" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#123641" text-anchor="middle">Event PEER_FIN</text>
+<path d="M70 262 L254 262" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M254 262 L250.5691652745447 264.0565439666125" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M254 262 L250.5691652745447 259.9434560333875" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="163" y="258" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#123641" text-anchor="middle">CLOSE</text>
+<path d="M257 270 L441 270" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M441 270 L437.56916527454473 272.0565439666125" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M441 270 L437.56916527454473 267.9434560333875" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="266" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">FIN</text>
+<path d="M441 288 L260 288" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 288 L263.43083472545527 285.9434560333875" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M260 288 L263.43083472545527 290.0565439666125" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="350" y="284" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#006F75" text-anchor="middle">ACK</text>
+<path d="M254 292 L72 292" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M72 292 L75.4308347254553 289.9434560333875" stroke="#006F75" stroke-width="1" fill="none"/>
+<path d="M72 292 L75.4308347254553 294.0565439666125" stroke="#006F75" stroke-width="1" fill="none"/>
+<text x="163" y="288" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="8.8" fill="#123641" text-anchor="middle">Event CLOSED</text>
+</svg>
