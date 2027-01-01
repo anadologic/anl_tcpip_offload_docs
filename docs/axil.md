@@ -97,7 +97,7 @@ Event i increments counter i and latches cause bit i. `irq_o` is high while an e
 | 20 | TCP segment sent again |
 | 21 | Fast retransmission after duplicate acknowledgments |
 | 22 | Duplicate acknowledgment received |
-| 23 | TCP segment out of order, dropped |
+| 23 | TCP segment received out of order |
 | 24 | Invalid TCP checksum |
 | 25 | TCP reset sent |
 | 26 | TCP reset received that ended a connection |

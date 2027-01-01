@@ -12,19 +12,19 @@ It carries byte copies of the VHDL in `rtl/`. The release packager stops if they
 
 ## Placed and routed in nine families
 
-On 31 December 2026, Vivado 2023.2 placed and routed the entry with default parameters out of context for one part per family. The defaults are one TCP connection with 16 KiB buffers. LUT and register counts are routed. All designs had zero routing errors and met timing.
+On 1 January 2027, Vivado 2023.2 placed and routed the entry with default parameters out of context for one part per family. The defaults are one TCP connection with 16 KiB buffers. LUT and register counts are routed. All designs had zero routing errors and met timing.
 
 | Family | Part | Clock | LUTs | Registers | Setup slack (ns) | Hold slack (ns) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Artix-7 | `xc7a100tcsg324-1` | 100 MHz | 8,137 | 7,202 | +0.252 | +0.098 |
-| Zynq-7000 | `xc7z020clg484-1` | 100 MHz | 8,136 | 7,202 | +0.298 | +0.083 |
-| Spartan-7 | `xc7s50csga324-1` | 100 MHz | 8,119 | 7,202 | +0.190 | +0.070 |
-| Kintex-7 | `xc7k70tfbv676-1` | 100 MHz | 8,102 | 7,202 | +1.372 | +0.050 |
-| Virtex-7 | `xc7vx485tffg1157-1` | 100 MHz | 8,106 | 7,202 | +1.246 | +0.057 |
-| Kintex UltraScale | `xcku025-ffva1156-1-c` | 100 MHz | 8,106 | 7,197 | +2.410 | +0.053 |
-| Kintex UltraScale+ | `xcku3p-ffvb676-2-e` | 100 MHz | 8,111 | 7,197 | +4.864 | +0.025 |
-| Artix UltraScale+ | `xcau20p-ffvb676-1-e` | 100 MHz | 8,110 | 7,197 | +4.112 | +0.028 |
-| Zynq UltraScale+ | `xczu3eg-sbva484-1-e` | 100 MHz | 8,109 | 7,197 | +4.419 | +0.042 |
+| Artix-7 | `xc7a100tcsg324-1` | 100 MHz | 8,317 | 7,334 | +0.281 | +0.098 |
+| Zynq-7000 | `xc7z020clg484-1` | 100 MHz | 8,312 | 7,334 | +0.282 | +0.085 |
+| Spartan-7 | `xc7s50csga324-1` | 100 MHz | 8,284 | 7,334 | +0.265 | +0.072 |
+| Kintex-7 | `xc7k70tfbv676-1` | 100 MHz | 8,273 | 7,334 | +1.543 | +0.057 |
+| Virtex-7 | `xc7vx485tffg1157-1` | 100 MHz | 8,265 | 7,334 | +0.957 | +0.067 |
+| Kintex UltraScale | `xcku025-ffva1156-1-c` | 100 MHz | 8,452 | 7,332 | +2.883 | +0.053 |
+| Kintex UltraScale+ | `xcku3p-ffvb676-2-e` | 100 MHz | 8,450 | 7,332 | +4.683 | +0.026 |
+| Artix UltraScale+ | `xcau20p-ffvb676-1-e` | 100 MHz | 8,453 | 7,332 | +4.411 | +0.035 |
+| Zynq UltraScale+ | `xczu3eg-sbva484-1-e` | 100 MHz | 8,450 | 7,332 | +3.768 | +0.026 |
 
 Each design uses 12.5 block RAM tiles and no DSPs. All nine runs used Vivado's default directives.
 
@@ -40,4 +40,4 @@ One Vivado block design contained the entry with two connections behind an AMD S
 
 ## Simulation of the packaged core
 
-The core that Vivado generated from the catalog entry passed 20 scripts of the TCP bench in XSim. They cover opening and closing, loss, windows, resets, options and damaged frames through the registers.
+The core that Vivado generated from the catalog entry passed 21 scripts of the TCP bench in XSim. They cover opening and closing, loss, data behind a gap, windows, resets, options and damaged frames through the registers.

@@ -69,7 +69,7 @@ The command input is ready again when the last frame of the previous connection 
 | 4 | TIMEOUT | No answer after all attempts, or no way to the peer |
 | 5 | REFUSED | The peer has refused an open |
 | 6 | RETRANSMIT | A segment was sent again |
-| 7 | RX_DROP | Received data was dropped because it was out of order or beyond the window. The peer sends it again |
+| 7 | RX_DROP | Received data was dropped because it was beyond the window or behind a second gap. The peer sends it again |
 
 A server typically holds `tcp_relisten_i` high and issues one LISTEN. It answers PEER_FIN with CLOSE when it has nothing more to send. A client issues CONNECT and waits for CONNECTED or CLOSED. FIN-WAIT-2 has no timeout. Use ABORT if a peer never closes its side.
 
@@ -81,6 +81,8 @@ TCP carries bytes, not packets. The segment boundaries of the peer mean nothing 
 - **Transmit.** Use a partial `TKEEP` only together with `TLAST`. `TLAST` means push: a segment that empties the buffer up to here carries PSH. The core sends as soon as data is buffered and the window of the peer allows it. `TREADY` is low while the buffer is full, and in every state except ESTABLISHED and CLOSE-WAIT.
 - **Receive.** A beat carries one to four bytes. The core does not wait for a full word. `TLAST` marks the last byte of a segment with PSH or FIN. Data that is already buffered stays readable after the connection has ended, until the next LISTEN or CONNECT.
 - If the application stops reading, the receive window closes and the peer stops. Other connections continue.
+
+Data that arrives behind a gap is kept in the receive buffer and acknowledged at once when the gap closes. The core keeps one such run of bytes. Data behind a second gap is dropped, and so is a FIN behind a gap.
 
 The core keeps sent data until the peer has acknowledged it and repeats it after a timeout or three duplicate acknowledgments. The application is not involved. A connection that ends with TIMEOUT or RESET_RX may have lost the last data in both directions. Only an orderly close by both sides proves that everything arrived.
 
@@ -130,6 +132,6 @@ Intervals double with every attempt. Keep `C_TCP_RTO_MS` above the delayed ackno
 
 The core is meant for local or dedicated links. It has no congestion control, selective acknowledgment, window scaling, keepalive or measured round-trip time. The initial sequence number is not the keyed hash of RFC 6528. Simultaneous open is not supported. The TIME-WAIT state is shorter than the RFC demands.
 
-Segments behind a gap are answered but not stored, so after a loss on the way to the core the peer has to send them again. Windows often waits for its timeout of 300 ms in this case. With 1 of 1,024 frames dropped on purpose, the AXKU3 received 25 to 55 Mb/s instead of about 480 Mb/s, while sending kept about 500 Mb/s. A link that regularly loses frames is no place for this core.
+After a single loss on the way to the core, the peer repeats one segment and the stream goes on, because the data behind the gap is kept. With 1 of 1,024 frames dropped on purpose, the AXKU3 still received about 500 Mb/s from Windows. Several losses within one window leave more than one gap. The core keeps the data behind the first one only, and the peer has to send the rest again, often after its own timeout of 300 ms. With 1 of 128 frames dropped, about 100 Mb/s remained in each direction. A link that regularly loses frames is no place for this core.
 
 Frames are untagged Ethernet II with IPv4 and a 20-byte header. IP options, fragments, VLAN tags, DHCP, IPv6, multicast and jumbo frames are not supported.
